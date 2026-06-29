@@ -279,7 +279,7 @@ class MduiCron extends HTMLElement {
         const preview = this.shadowRoot.querySelector('.cron-preview');
         
         if (mode=== '-') {
-            this._value = '';
+            this._value = '-';
             display.textContent = '已禁用定时任务';
             preview.classList.add('disabled');
             this._triggerChange();
