@@ -134,7 +134,7 @@ class MduiCron extends HTMLElement {
                     variant="outlined"
                     required
                 >
-                    <mdui-menu-item value="">不启用</mdui-menu-item>
+                    <mdui-menu-item value="-">不启用</mdui-menu-item>
                     <mdui-menu-item value="day">每天执行</mdui-menu-item>
                     <mdui-menu-item value="nDay">每隔N天执行</mdui-menu-item>
                     <mdui-menu-item value="nHour">每隔N小时执行</mdui-menu-item>
@@ -278,7 +278,7 @@ class MduiCron extends HTMLElement {
         const display = this.shadowRoot.querySelector('.cron-display');
         const preview = this.shadowRoot.querySelector('.cron-preview');
         
-        if (!mode) {
+        if (mode=== '-') {
             this._value = '';
             display.textContent = '已禁用定时任务';
             preview.classList.add('disabled');
